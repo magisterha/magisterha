@@ -8,10 +8,10 @@ My background in Classical Philology has given me a deep understanding of the st
 ---
 
 ### Core Competencies
-* Prompt Engineering: Expert in crafting effective prompts for code generation, data analysis, and task automation.
-* Natural Language Processing (NLP): Practical experience using NLP libraries to manipulate and analyze text-based data.
-* Programming Languages: Proficiency in Python, acquired through real-world problem-solving with AI assistance.
-* Data Analysis & Libraries: Hands-on experience with Pandas, NumPy, and Scikit-learn, applied to my projects.
+* Prompt Engineering
+* Natural Language Processing (NLP)
+* Programming Languages
+* Data Analysis & Libraries
 
 ---
 
